@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Christeen K Denny — Portfolio Website
 
-## Getting Started
+A modern, high-end personal portfolio built with **Next.js**, **Tailwind CSS**, **Framer Motion**, and **Three.js / React Three Fiber**.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38bdf8?logo=tailwindcss)
+![Three.js](https://img.shields.io/badge/Three.js-r170-black?logo=threedotjs)
+
+## ✨ Features
+
+- **Dark Futuristic Theme** — #050505 base with neon-blue accents
+- **3D Particle Background** — Interactive floating particles with mouse parallax
+- **Glassmorphism UI** — Frosted-glass cards with subtle glow effects
+- **Smooth Animations** — Scroll-triggered reveals powered by Framer Motion
+- **Fully Responsive** — Optimized for desktop, tablet, and mobile
+- **SEO Ready** — Proper meta tags, semantic HTML, Open Graph data
+
+## 🚀 Getting Started
+
+### Prerequisites
+- **Node.js** ≥ 18
+- **npm** ≥ 9
+
+### Install & Run
 
 ```bash
+# 1. Install dependencies
+npm install
+
+# 2. Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# 3. Open in browser
+# → http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Build for Production
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🌐 Deploy to Vercel
 
-## Learn More
+This project is optimized for instant deployment on [Vercel](https://vercel.com):
 
-To learn more about Next.js, take a look at the following resources:
+1. Push this repo to **GitHub**
+2. Go to [vercel.com/new](https://vercel.com/new)
+3. Import your repository
+4. Vercel auto-detects Next.js — click **Deploy**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+That's it! Your site will be live in ~60 seconds.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Alternative: Vercel CLI
 
-## Deploy on Vercel
+```bash
+npm i -g vercel
+vercel
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📁 Project Structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+src/
+├── app/
+│   ├── globals.css      # Theme, glassmorphism, glow utilities
+│   ├── layout.tsx        # Root layout with fonts & SEO
+│   └── page.tsx          # Main page (assembles all sections)
+├── components/
+│   ├── ParticleBackground.tsx   # 3D particles + grid (R3F)
+│   ├── Navbar.tsx               # Sticky glass navbar
+│   ├── SectionWrapper.tsx       # Scroll-animated section wrapper
+│   ├── Hero.tsx                 # Hero section
+│   ├── About.tsx                # About + stats
+│   ├── Skills.tsx               # Skills grid
+│   ├── Experience.tsx           # Timeline
+│   ├── Projects.tsx             # Project cards
+│   ├── Certifications.tsx       # Badge cards
+│   ├── Contact.tsx              # Form + socials
+│   └── Footer.tsx               # Footer
+```
+
+## 🛠 Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js 15 | Framework (App Router) |
+| TypeScript | Type safety |
+| Tailwind CSS 4 | Styling |
+| Framer Motion | Animations |
+| Three.js / R3F | 3D background |
+| Lucide React | Icons |
+
+## 📝 Customization
+
+- **Resume**: Place your resume PDF at `public/resume.pdf`
+- **Profile Image**: Replace the placeholder in `About.tsx`
+- **Social Links**: Update URLs in `Contact.tsx`
+- **Content**: Each section component has clearly labeled data arrays at the top of the file
+
+## 📄 License
+
+MIT © 2026 Christeen K Denny
